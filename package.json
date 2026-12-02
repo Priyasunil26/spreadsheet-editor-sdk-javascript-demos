@@ -5,9 +5,8 @@
     "author": "Syncfusion Inc.",
     "license": "SEE LICENSE IN license",
     "dependencies": {
-        "@syncfusion/ej2": "35.2.14"
+        "@syncfusion/ej2": "*"
     },
-
     "devDependencies": {
         "browser-sync": "^2.29.3",
         "elasticlunr": "0.9.5",
