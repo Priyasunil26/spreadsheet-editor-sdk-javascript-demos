@@ -34,8 +34,8 @@ this.default = function () {
     //Initialize Spreadsheet component.
     var spreadsheet = new ej.spreadsheet.Spreadsheet({
         sheets: sheets,
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function () {
             spreadsheet.wrap("C2:P2");
             spreadsheet.merge('A1:B1');

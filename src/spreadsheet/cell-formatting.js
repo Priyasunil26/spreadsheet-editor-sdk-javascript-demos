@@ -187,16 +187,16 @@ this.default = function () {
                 // Applying cell formatting before rendering the particular cell
                 switch (args.cell.value) {
                     case 'Delivered':
-                        spreadsheet.cellFormat({ color: '#10c469', textDecoration: 'line-through' }, args.address);
+                        spreadsheet.cellFormat({ color: '#205107', textDecoration: 'line-through' }, args.address);
                         break;
                     case 'Shipped':
-                        spreadsheet.cellFormat({ color: '#62c9e8' }, args.address);
+                        spreadsheet.cellFormat({ color: '#01579B' }, args.address);
                         break;
                     case 'Pending':
-                        spreadsheet.cellFormat({ color: '#FFC107', textDecoration: 'underline' }, args.address);
+                        spreadsheet.cellFormat({ color: '#914C00', textDecoration: 'underline' }, args.address);
                         break;
                     case 'Cancelled':
-                        spreadsheet.cellFormat({ color: '#ff5b5b' }, args.address);
+                        spreadsheet.cellFormat({ color: '#B3261E' }, args.address);
                         break;
                 }
             }

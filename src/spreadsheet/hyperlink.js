@@ -16,7 +16,7 @@
                     {
                         cells: [{ value: 'Shopping Cart', style: {
                                 fontSize: '20pt', fontWeight: 'bold',
-                                textAlign: 'center', backgroundColor: '#279377', verticalAlign: 'middle', color: '#ffffff'
+                                textAlign: 'center', backgroundColor: '#1B7962', verticalAlign: 'middle', color: '#FFFFFF'
                             }
                         }]
                     },
@@ -118,20 +118,20 @@
                 ]
             }
         ],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function() {
                 spreadsheet.merge('Cart!A1:F2');
                 spreadsheet.numberFormat('$#,##0.00', 'Cart!D4:F12');
                 spreadsheet.setBorder({ border: '1px solid #A6A6A6' }, 'Cart!A1:F12');
                 spreadsheet.cellFormat({ textAlign: 'center', verticalAlign: 'middle' }, 'A1:F13');
                 spreadsheet.cellFormat({
-                    fontWeight: 'bold', textAlign: 'center', backgroundColor: '#279377',
-                    color: '#ffffff'
+                    fontWeight: 'bold', textAlign: 'center', backgroundColor: '#1B7962',
+                    color: '#FFFFFF'
                 }, 'Cart!A3:F3');
                 spreadsheet.cellFormat({
-                    fontWeight: 'bold', textAlign: 'center', backgroundColor: '#279377',
-                    color: '#ffffff'
+                    fontWeight: 'bold', textAlign: 'center', backgroundColor: '#1B7962',
+                    color: '#FFFFFF'
                 }, 'Stock!A1:E1');
                 spreadsheet.wrap('Stock!B1:D1');
                 spreadsheet.setBorder({ border: '1px solid #A6A6A6' }, 'Stock!A1:E10');

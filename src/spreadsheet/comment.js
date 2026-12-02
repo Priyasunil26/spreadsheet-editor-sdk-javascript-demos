@@ -5,8 +5,8 @@ this.default = function () {
     var spreadsheet = new ej.spreadsheet.Spreadsheet({
         // To show the comments review pane on initial rendering.
         showCommentsPane: true,
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         // Added comments using the data binding
         sheets: [{
             name: 'Shipment Details',

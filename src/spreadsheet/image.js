@@ -90,15 +90,15 @@ this.default = function() {
         ],
             columns: [{ width: 20 }, { width: 100 }, { width: 208 }, { width: 200 }, { width: 200 }, { width: 200 }]
         }],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         //Application level customization
         created: function() {
             spreadsheet.merge('B2:F2');
             spreadsheet.merge('B4:F4');
             spreadsheet.cellFormat({ fontSize: '28pt', fontFamily: 'Arial', color: '#3a3838', verticalAlign: 'middle', textAlign: 'center' }, 'B4');
-            spreadsheet.cellFormat({ fontSize: '16pt', fontFamily: 'Calibri', color: '#757171', verticalAlign: 'middle' }, 'B6:F6');
-            spreadsheet.cellFormat({ fontSize: '14pt', fontFamily: 'Calibri', color: '#757171', verticalAlign: 'middle', textAlign: 'center' }, 'B7:B13');
+            spreadsheet.cellFormat({ fontSize: '16pt', fontFamily: 'Calibri', color: '#332F2F', verticalAlign: 'middle' }, 'B6:F6');
+            spreadsheet.cellFormat({ fontSize: '14pt', fontFamily: 'Calibri', color: '#332F2F', verticalAlign: 'middle', textAlign: 'center' }, 'B7:B13');
             spreadsheet.cellFormat({ fontSize: '14pt', color: '#000000', verticalAlign: 'middle' }, 'C7:F13');
             spreadsheet.setBorder({ border: '1px solid #e0e0e0' }, 'B7:F13', 'Horizontal');
             }

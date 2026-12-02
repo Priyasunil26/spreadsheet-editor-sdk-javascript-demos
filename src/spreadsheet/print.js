@@ -22,16 +22,16 @@ this.default = function () {
                         index: 1,
                         cells: [
                             { index: 3, wrap: true, style: {
-                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#919aff',
-                                    verticalAlign: 'middle', color: '#ffffff'
+                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#4E4EE6',
+                                    verticalAlign: 'middle', color: '#FFFFFF'
                                 } },
                             { index: 4, wrap: true, style: {
-                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#919aff',
-                                    verticalAlign: 'middle', color: '#ffffff'
+                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#4E4EE6',
+                                    verticalAlign: 'middle', color: '#FFFFFF'
                                 } },
                             { index: 5, style: {
-                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#919aff',
-                                    verticalAlign: 'middle', color: '#ffffff'
+                                    fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#4E4EE6',
+                                    verticalAlign: 'middle', color: '#FFFFFF'
                                 } }
                         ], height: 45
                     },
@@ -407,15 +407,15 @@ this.default = function () {
             }
         ],
         created: function () {
-            spreadsheet.cellFormat({ fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#919aff',
-                    verticalAlign: 'middle', color: '#ffffff' }, 'Car Sales!A2:C2');
-            spreadsheet.cellFormat({ fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#919aff',
-                    verticalAlign: 'middle', color: '#ffffff' }, 'Yearly Report!A2:G2');
+            spreadsheet.cellFormat({ fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#4E4EE6',
+                    verticalAlign: 'middle', color: '#FFFFFF' }, 'Car Sales!A2:C2');
+            spreadsheet.cellFormat({ fontSize: '13pt', fontWeight: 'bold', textAlign: 'center', backgroundColor: '#4E4EE6',
+                    verticalAlign: 'middle', color: '#FFFFFF' }, 'Yearly Report!A2:G2');
             spreadsheet.numberFormat('$#,##0.00', 'Car Sales!F3:F59');
             spreadsheet.numberFormat('m/d/yyyy', 'Car Sales!E3:E58');
         },
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
     }
 );
     spreadsheet.appendTo('#spreadsheet');

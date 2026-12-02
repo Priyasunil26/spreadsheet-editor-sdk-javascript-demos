@@ -76,8 +76,8 @@ this.default = function () {
                 width: 73
             }]
         },  ],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function() {
             spreadsheet.merge('A1:H1');
             spreadsheet.cellFormat({ fontWeight: 'bold', textAlign: 'center' }, 'A2:H2');
@@ -91,8 +91,8 @@ this.default = function () {
             spreadsheet.conditionalFormat({ type: 'ThreeStars', range: 'H3:H18' });
             spreadsheet.conditionalFormat({ type: "Top10Items", value:'1', format:{ style:{ color: '#ffffff',
              backgroundColor: '#009999', fontWeight: 'bold'}}, range: 'F3:F18' });
-            spreadsheet.conditionalFormat({ type: "Bottom10Items", value:'1', format:{ style:{ color: '#ffffff',
-             backgroundColor: '#c68d53', fontWeight: 'bold'}}, range: 'F3:F18' });
+            spreadsheet.conditionalFormat({ type: "Bottom10Items", value:'1', format:{ style:{ color: '#FFFFFF',
+             backgroundColor: '#A56C32', fontWeight: 'bold'}}, range: 'F3:F18' });
             spreadsheet.conditionalFormat({ type: 'Formula', value: '=H3>=4.5', cFColor: 'GreenFT', range: 'H3:H18' });
             // Text overflow
             spreadsheet.cellFormat({ fontWeight: 'bold' }, 'F20:H23');

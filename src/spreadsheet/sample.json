@@ -145,7 +145,6 @@
             "url": "cell-formatting",
             "name": "Cell Formatting",
             "category": "Formatting",
-            "type": "update",
             "api": {
                 "sheets": [
                     "columns",

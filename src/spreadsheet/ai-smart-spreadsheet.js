@@ -148,8 +148,8 @@ this.default = function () {
 
     var spreadsheet = new ej.spreadsheet.Spreadsheet({
         sheets: sheet,
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: OnCreate,
         enableAIAssist: true,
         aiAssistSettings: aiAssistSettings,

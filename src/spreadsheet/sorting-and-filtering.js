@@ -32,8 +32,8 @@ this.default = function () {
                 width: 124
             }]
         }],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function() {
             // Sorted B(Employee Name field) column in ascending order
             /* custom code start: spreadsheet formatting (visible in non-Arabic) */

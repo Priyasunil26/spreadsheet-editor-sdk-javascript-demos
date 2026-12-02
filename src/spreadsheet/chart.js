@@ -12,7 +12,7 @@ this.default = function () {
                     {
                         height: 30,
                         cells: [
-                            { value: 'Gross Domestic Product (in trillions)', style: { backgroundColor: '#e56590', color: '#fff', fontWeight: 'bold', textAlign: 'center', verticalAlign: 'middle' } }
+                            { value: 'Gross Domestic Product (in trillions)', style: { backgroundColor: '#D21856', color: '#F5F5F5', fontWeight: 'bold', textAlign: 'center', verticalAlign: 'middle' } }
                         ]
                     },
                     {
@@ -26,11 +26,11 @@ this.default = function () {
                 ]
             }
         ],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function () {
             // Formatting cells dynamically using cellFormat method
-            spreadsheet.cellFormat({ backgroundColor: '#e56590', color: '#fff', fontWeight: 'bold', textAlign: 'center' }, 'A3:E3');
+            spreadsheet.cellFormat({ backgroundColor: '#D21856', color: '#F5F5F5', fontWeight: 'bold', textAlign: 'center' }, 'A3:E3');
             // Applying currency format to the specified range.
             spreadsheet.numberFormat('$#,##0.00', 'B4:E10');
             // Merging the cells from A1 to E1

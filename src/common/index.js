@@ -1552,7 +1552,7 @@ function setPropertySectionHeight() {
 function routeDefault() {
     crossroads.addRoute('', function () {
         var defaultRoute = isDocumentLibraryWorkspace()
-            ? (defaultSamples['pdf'] || 'pdf/default.html')
+            ? (defaultSamples['pdf'] || 'spreadsheet/default.html')
             : 'spreadsheet/default.html';
         window.location.href = '#/' + selectedTheme + '/' + defaultRoute;
         isInitRedirected = true;
@@ -1561,7 +1561,7 @@ function routeDefault() {
         var hash = request.split('.html')[0].split('/');
         if (samplePath.indexOf(hash.slice(1).join('/')) === -1) {
             var fallbackRoute = isDocumentLibraryWorkspace()
-                ? (defaultSamples['pdf'] || defaultSamples[hash[1]] || 'pdf/default.html')
+                ? (defaultSamples['pdf'] || defaultSamples[hash[1]] || 'spreadsheet/default.html')
                 : (defaultSamples[hash[1]] || 'spreadsheet/default.html');
             location.hash = '#/' + hash[0] + '/' + fallbackRoute;
             isInitRedirected = true;

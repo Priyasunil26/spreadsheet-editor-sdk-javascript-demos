@@ -25,8 +25,8 @@
                 ],
                 columns: [{ width: 88 }, { width: 120 }, { width: 106 }, { width: 98 }, { width: 110 }, { width: 110 }, { width: 110 }, { width: 98}, { width: 130}]
             }  ],
-        openUrl: 'http://localhost:62528/api/spreadsheet/open',
-        saveUrl: 'http://localhost:62528/api/spreadsheet/save',
+        openUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/open',
+        saveUrl: 'https://document.syncfusion.com/web-services/spreadsheet-editor/api/spreadsheet/save',
         created: function() {
             spreadsheet.merge('A1:I2');
             spreadsheet.setBorder({ border: '1px solid #A6A6A6' }, "A1:I13");
