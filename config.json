@@ -42,6 +42,7 @@
         "license"
     ],
     "platform": "javascript",
+    "licenseKey": "{SyncfusionJSLicensekey}",
     "paths": {
         "src": "./src",
         "common": "./src/common",
