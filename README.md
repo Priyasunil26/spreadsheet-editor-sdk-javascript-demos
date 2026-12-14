@@ -1,4 +1,4 @@
-# document-processing-sdk-js-demos
+# Spreadsheet-editor-sdk-js-demos
 
 JavaScript sample demos showcasing the Spreadsheet Libraries SDK.
 
